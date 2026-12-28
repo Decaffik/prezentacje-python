@@ -1,0 +1,34 @@
+# --- Slidev / Node.js / Vite ---
+node_modules/
+dist/
+*.local
+.vite-inspect/
+.remote-assets/
+components.d.ts
+npm-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Opcjonalnie — odkomentuj, jeśli nie chcesz commitować lokalnych eksportów
+# *-export/
+# *.pdf
+# *.pptx
+
+# --- WebStorm / JetBrains ---
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# --- Windows ---
+Thumbs.db
+Thumbs.db:encryptable
+ehthumbs.db
+ehthumbs_vista.db
+[Dd]esktop.ini
+$RECYCLE.BIN/
+*.lnk
+*.stackdump
+
+# --- macOS (zostawione na wypadek otwierania repo na Macu) ---
+.DS_Store

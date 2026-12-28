@@ -1,0 +1,16 @@
+{
+  "name": "python-dla-poczatkujacych-slidev",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "slidev --open",
+    "build": "slidev build",
+    "export": "slidev export",
+    "export:pptx": "slidev export --format pptx"
+  },
+  "dependencies": {
+    "@slidev/cli": "^53.5.0",
+    "@slidev/theme-default": "latest",
+    "vue": "^3.5.13"
+  }
+}
