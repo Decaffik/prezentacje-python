@@ -108,16 +108,21 @@ Przechodź strzałkami (`→`), żeby zobaczyć natywną animację **Shiki Magic
 
 ````md magic-move
 ```python
-print("Hello, World!")
+print('Hello world')
 ```
 ```python
-print('Hello, World!')  # apostrofy działają identycznie
+print("Welcome in Damian's World!")  # cudzysłowy "ratują" apostrof w Damian's
 ```
 ```python
-print("Poziom:", 5)     # przecinek wstawia spację między argumentami
+print("""3 cudzysłowia
+działają w
+wielu liniach""")
 ```
 ```python
-print("ha" * 3, "Wynik:", 2 + 3 * 4)
+print("🐍", "lubi", "teksty", "w", "wielu", "liniach")  # przecinek wstawia spację
+```
+```python
+print()  # pusta linia — tak robisz przerwę w konsoli
 ```
 ````
 
