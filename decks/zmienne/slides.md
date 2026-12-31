@@ -232,6 +232,9 @@ print(f"Witaj, {imie} z {miasto}!")
 <!-- Notatka: f-string to skrót od formatted string. Pokaż na żywo co się stanie po usunięciu litery f (klamry zostaną tekstem). Ćwiczenie z poziomem zrobi część sali na głos. -->
 
 ---
+<script setup lang="ts">
+import { lesson2Quiz } from './data/lesson02'
+</script>
 
 <span class="eyebrow text-[#fb7185]">SPRAWDŹ SIĘ</span>
 
