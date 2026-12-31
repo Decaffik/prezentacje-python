@@ -38,6 +38,8 @@ class: slide-bg-grid flex flex-col items-center justify-center text-center
   <span class="px-2.5 py-1 rounded-lg bg-white/5 border border-white/10 text-[#fb7185]">Quiz</span>
 </div>
 
+<!-- Notatka: Powitanie; pytanie kto programował wcześniej. Plan: historia -> zastosowania -> Hello World -> lab -> quiz. ~45 min. -->
+
 ---
 
 <script setup lang="ts">
@@ -62,6 +64,8 @@ import { lesson1Features } from './data/lesson01'
 
 <PythonFeatures :items="lesson1Features" />
 
+<!-- Notatka: Guido van Rossum, 1991, nazwa od Monty Pythona. Karty cech omawiaj swobodnie - szczegóły "dynamicznego typowania" wrócą na lekcji 3. -->
+
 ---
 
 <script setup lang="ts">
@@ -74,6 +78,8 @@ import { lesson1UseCases } from './data/lesson01'
 
 <div class="mt-5">
   <UseCasesExplorer :items="lesson1UseCases" />
+
+<!-- Notatka: Zapytaj, kogo co ciekawi. Bot na Discorda jest najbliższy uczestnikom - pokaż jego jako przykład. -->
 </div>
 
 ---
@@ -88,6 +94,8 @@ import { lesson1Cons, lesson1Pros, lesson1Verdicts } from './data/lesson01'
 
 <ProsConsBoard :pros="lesson1Pros" :cons="lesson1Cons" :verdicts="lesson1Verdicts" />
 
+<!-- Notatka: Uczciwie o wadach (wolniejszy od C++, GIL). Werdykty: odgadnijcie razem przed odsłonięciem odpowiedzi. -->
+
 ---
 
 <span class="eyebrow text-[#facc15]">PIERWSZY PROGRAM</span>
@@ -96,6 +104,8 @@ import { lesson1Cons, lesson1Pros, lesson1Verdicts } from './data/lesson01'
 
 <div class="mt-4">
   <PrintAnatomy sample-text="Hello, World!" />
+
+<!-- Notatka: Pierwszy program! Czytaj elementy po kolei: nazwa print, nawiasy, cudzysłów, średnik zbędny. -->
 </div>
 
 ---
@@ -150,6 +160,8 @@ print()  # pusta linia — tak robisz przerwę w konsoli
   W Pythonie nie potrzebujesz średnika <code>;</code> na końcu linii, a wielkość liter ma znaczenie (<code>print</code> ≠ <code>Print</code>).
 </div>
 
+<!-- Notatka: Klikaj kolejno. Pytanie do sali: dlaczego tu cudzysłów, a nie apostrof? (apostrof w Damian's). Potrójny cudzysłów = wiele linii. -->
+
 ---
 
 <span class="eyebrow text-[#38bdf8]">DOBRE PRAKTYKI</span>
@@ -158,6 +170,8 @@ print()  # pusta linia — tak robisz przerwę w konsoli
 
 <div class="mt-3">
   <CommentsDemo />
+
+<!-- Notatka: # to notatka dla człowieka; zakomentowany kod = "wyłączona" linia. Pokaż na żywo w edytorze. -->
 </div>
 
 ---
@@ -172,6 +186,8 @@ import { lesson1LabPresets } from './data/lesson01'
 
 <div class="mt-2">
   <PythonPrintLab :presets="lesson1LabPresets" />
+
+<!-- Notatka: Każdy odpala Hello World i potem wariant po swojemu. Presety "Zepsuj" pokazują, że błędy są normalne i nic nie psują. -->
 </div>
 
 ---
@@ -186,6 +202,8 @@ import { lesson1ErrorRiddles } from './data/lesson01'
 
 <div class="mt-6">
   <ErrorCards :riddles="lesson1ErrorRiddles" />
+
+<!-- Notatka: Sala zgaduje PRZED kliknięciem karty. Ucz czytania błędów od dołu (traceback). -->
 </div>
 
 ---
@@ -199,6 +217,8 @@ import { lesson1Quiz } from './data/lesson01'
 # Quiz końcowy
 
 <PythonQuiz :questions="lesson1Quiz" />
+
+<!-- Notatka: 5 pytań. Po każdym krótkie omówienie czemu taka odpowiedź. -->
 
 ---
 
@@ -218,7 +238,7 @@ import { lesson1Roadmap } from './data/lesson01'
     </div>
     <div class="ide-card p-4">
       <div class="text-xs font-mono text-[#4ade80] mb-1">02 • Wyjście</div>
-      <p class="text-sm leading-relaxed">Funkcja <code>print()</code> wyświetla tekst i liczby w konsoli.</p>
+      <p class="text-sm leading-relaxed">Funkcja <code>print()</code> wyświetla tekst w konsoli.</p>
     </div>
     <div class="ide-card p-4">
       <div class="text-xs font-mono text-[#facc15] mb-1">03 • Notatki</div>
@@ -226,7 +246,7 @@ import { lesson1Roadmap } from './data/lesson01'
     </div>
     <div class="ide-card p-4">
       <div class="text-xs font-mono text-[#fb7185] mb-1">04 • Błędy</div>
-      <p class="text-sm leading-relaxed"><code>SyntaxError</code>, <code>NameError</code> i <code>TypeError</code> uczą szybciej.</p>
+      <p class="text-sm leading-relaxed"><code>SyntaxError</code> i <code>NameError</code> uczą szybciej.</p>
     </div>
   </div>
 
@@ -234,3 +254,39 @@ import { lesson1Roadmap } from './data/lesson01'
     <NextStepsChecklist :topics="lesson1Roadmap" />
   </div>
 </div>
+
+<!-- Notatka: 4 karty to streszczenie lekcji. Zapowiedz lekcję 2: zmienne i input(). -->
+
+---
+
+<span class="eyebrow text-[#4ade80]">ZADANIE NA KONIEC</span>
+
+# Przedstaw się kodem 🎯
+
+<div class="grid grid-cols-12 gap-5 mt-3">
+  <div class="col-span-7">
+
+```python
+print('Cześć, jestem ...')
+print("Ulubione powiedzisko: ...")
+print()
+
+print("""Trzy prawdy o mnie:
+- ...
+- ...
+- ...""")
+```
+
+  </div>
+  <div class="col-span-5 rounded-xl p-4 bg-[#4ade80]/10 border border-[#4ade80]/30 text-sm">
+    <div class="text-[11px] font-mono uppercase text-[#4ade80] mb-2">Wymagania</div>
+    <div class="space-y-1.5">
+      <div>✅ apostrofy <code>'...'</code></div>
+      <div>✅ cudzysłowy tam, gdzie w tekście jest apostrof</div>
+      <div>✅ potrójny cudzysłów <code>"""..."""</code> dla wielu linii</div>
+      <div>✅ pusta linia przez <code>print()</code></div>
+    </div>
+  </div>
+</div>
+
+<!-- Notatka: Zadanie na żywo lub domowe. Kluczowy haczyk: apostrof w tekście wymusza cudzysłów. Opcjonalnie na następnych zajęciach: kto pokaże swój kod. -->

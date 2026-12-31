@@ -163,12 +163,11 @@ export const lesson1Verdicts: VerdictItem[] = [
 export const lesson1LabPresets: LabPreset[] = [
     { label: 'Hello, World!', code: 'print("Hello, World!")', ok: true },
     { label: 'Z komentarzem', code: '# Mój pierwszy skrypt\nprint("Cześć!")  # powitanie\n# print("Tego nie widać")', ok: true },
-    { label: 'Tekst i liczba', code: 'print("Poziom:", 5)\nprint("Wynik:", 2 + 3 * 4)\nprint("ha" * 3)', ok: true },
-    { label: 'Pułapka 3,14', code: 'print(3,14)', ok: true },
+    { label: 'Wielu linii', code: 'print("""Dziś\nstartuję\nz Pythonem!""")', ok: true },
     { label: 'Zepsuj: brak ()', code: 'print "Hello"', ok: false },
     { label: 'Zepsuj: bez ""', code: 'print(Hello)', ok: false },
     { label: 'Zepsuj: zła liczba', code: 'print(12abc)', ok: false },
-    { label: 'Zepsuj: zły typ', code: 'print("Wiek: " + 15)', ok: false },
+    { label: 'Zepsuj: brak przecinka', code: 'print("Wynik:" 7)', ok: false },
 ]
 
 export const lesson1ErrorRiddles: ErrorRiddle[] = [
@@ -227,6 +226,9 @@ export const lesson1Quiz: QuizQuestion[] = [
     },
 ]
 
+// Pomysł na lekcję 2/3 (po input() i zmiennych): generator nazwy lokalnej drużyny piłkarskiej —
+// program wita użytkownika, pyta o ulubione zwierzę i miasto, po czym wypisuje
+// "Twoja nazwa drużyny to: Gepard Kraków".
 export const lesson1Roadmap: RoadmapTopic[] = [
     { lesson: 'Lekcja 2', title: 'Zmienne i input()', desc: 'Zapamiętywanie danych użytkownika i reagowanie na wpis z klawiatury.' },
     { lesson: 'Lekcja 3', title: 'Typy danych', desc: 'Rozróżnianie int, float, str, bool oraz świadoma konwersja typów.' },
