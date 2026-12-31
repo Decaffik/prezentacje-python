@@ -1,0 +1,72 @@
+{
+  "updated": "2027-01-01",
+  "floor": "computer-science",
+  "decks": [
+    {
+      "id": "python",
+      "path": "python/",
+      "act": "AKT I",
+      "title": "Python – wprowadzenie",
+      "status": "Dostępna",
+      "slides": 12,
+      "tags": ["print", "Hello World", "komentarze", "lab na żywo"],
+      "description": "Pierwszy kontakt z Pythonem: sposoby na print() odsłaniane kliknięcie po kliknięciu, komentarze, laboratorium kodu na żywo, quiz i zadanie „Przedstaw się kodem”.",
+      "project": "Przedstaw się kodem 🎯"
+    },
+    {
+      "id": "zmienne",
+      "path": "",
+      "act": "AKT II",
+      "title": "Zmienne i input()",
+      "status": "Wkrótce",
+      "slides": 14,
+      "tags": ["input()", "zmienne", "konwersja typów"],
+      "description": "Zapamiętywanie danych użytkownika i reagowanie na wpis z klawiatury.",
+      "project": "Generator nazwy drużyny piłkarskiej 🏈"
+    },
+    {
+      "id": "typy",
+      "path": "",
+      "act": "AKT III",
+      "title": "Typy danych",
+      "status": "Wkrótce",
+      "slides": 13,
+      "tags": ["int", "str", "float", "bool"],
+      "description": "Rozróżnianie typów i świadoma konwersja — po co w ogóle liczba to nie napis.",
+      "project": "Kalkulator i konwerter"
+    },
+    {
+      "id": "warunkowe",
+      "path": "",
+      "act": "AKT IV",
+      "title": "Instrukcje warunkowe",
+      "status": "Wkrótce",
+      "slides": 20,
+      "tags": ["if/elif/else", "porównania"],
+      "description": "Jak program podejmuje decyzje — rozgałęzienia zależne od danych.",
+      "project": "Interaktywna historia"
+    },
+    {
+      "id": "listy",
+      "path": "",
+      "act": "AKT V",
+      "title": "Listy",
+      "status": "Wkrótce",
+      "slides": 18,
+      "tags": ["listy", "indeksy", "ekwipunek RPG"],
+      "description": "Wiele wartości w jednej zmiennej — np. ekwipunek bohatera.",
+      "project": "Papier-kamień-nożyce"
+    },
+    {
+      "id": "petle",
+      "path": "",
+      "act": "AKT VI",
+      "title": "Pętle for i while",
+      "status": "Wkrótce",
+      "slides": 23,
+      "tags": ["for", "while", "range"],
+      "description": "Automatyzacja powtarzalnych czynności bez kopiowania linii kodu.",
+      "project": "Sklepikarz RPG i generator hasła"
+    }
+  ]
+}

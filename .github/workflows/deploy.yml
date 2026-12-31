@@ -30,11 +30,19 @@ jobs:
       - name: Install dependencies
         run: npm ci --omit=dev
 
-      - name: Build Slidev
-        run: npm run build -- --base "/${{ github.event.repository.name }}/"
-
-      - name: Copy index.html as 404.html
-        run: cp dist/index.html dist/404.html
+      - name: Build decks (Slidev) + landing
+        run: |
+          mkdir -p dist
+          for d in decks/*/slides.md; do
+            dir=$(dirname "$d")
+            name=$(basename "$dir")
+            npx slidev build "$d" --base "/${{ github.event.repository.name }}/$name/"
+            mkdir -p "dist/$name"
+            mv "$dir/dist" "dist/$name"
+          done
+          cp landing/index.html dist/index.html
+          cp landing/decks.json dist/decks.json
+          cp landing/index.html dist/404.html
 
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
