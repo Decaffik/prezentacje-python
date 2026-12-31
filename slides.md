@@ -100,34 +100,54 @@ import { lesson1Cons, lesson1Pros, lesson1Verdicts } from './data/lesson01'
 
 ---
 
-<span class="eyebrow text-[#38bdf8]">EWOLUCJA ZAPISU • MAGIC MOVE</span>
+<span class="eyebrow text-[#38bdf8]">PIERWSZE KROKI • KLIKAJ KOLEJNO</span>
 
-# Kilka wariantów `print()` w akcji
+# Sposoby na `print()` — każde kliknięcie odkrywa kolejny
 
-Przechodź strzałkami (`→`), żeby zobaczyć natywną animację **Shiki Magic Move**:
+<div class="mt-2 text-[13px]">
 
-````md magic-move
 ```python
 print('Hello world')
 ```
+
+<div v-click>
+
 ```python
 print("Welcome in Damian's World!")  # cudzysłowy "ratują" apostrof w Damian's
 ```
+
+</div>
+
+<div v-click>
+
 ```python
 print("""3 cudzysłowia
 działają w
 wielu liniach""")
 ```
+
+</div>
+
+<div v-click>
+
 ```python
 print("🐍", "lubi", "teksty", "w", "wielu", "liniach")  # przecinek wstawia spację
 ```
+
+</div>
+
+<div v-click>
+
 ```python
 print()  # pusta linia — tak robisz przerwę w konsoli
 ```
-````
 
-<div v-click class="mt-6 p-3.5 rounded-xl ide-card text-sm text-[#e6edf3]">
-  W Pythonie <span v-mark.underline.yellow>nie potrzebujesz średnika `;`</span> na końcu linii, a <span v-mark.circle.cyan>wielkość liter</span> ma znaczenie (`print` ≠ `Print`).
+</div>
+
+</div>
+
+<div v-click class="mt-3 p-3 rounded-xl ide-card text-[13px] text-[#e6edf3]">
+  W Pythonie nie potrzebujesz średnika <code>;</code> na końcu linii, a wielkość liter ma znaczenie (<code>print</code> ≠ <code>Print</code>).
 </div>
 
 ---
