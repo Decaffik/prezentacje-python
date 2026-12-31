@@ -15,14 +15,14 @@
     },
     {
       "id": "zmienne",
-      "path": "",
+      "path": "zmienne/",
       "act": "AKT II",
       "title": "Zmienne i input()",
-      "status": "Wkrótce",
-      "slides": 14,
-      "tags": ["input()", "zmienne", "konwersja typów"],
-      "description": "Zapamiętywanie danych użytkownika i reagowanie na wpis z klawiatury.",
-      "project": "Generator nazwy drużyny piłkarskiej 🏈"
+      "status": "Dostępna",
+      "slides": 9,
+      "tags": ["input()", "zmienne", "typy: int/float/str/bool", "f-string"],
+      "description": "Program, który pamięta i pyta: cztery typy danych (int, float, str, bool), zmienna milion = 1_000_000, pułapka input() zawsze-zwraca-tekst i f-string. Zadanie: przywitanie gracza zależne od wpisu.",
+      "project": "Przywitanie gracza 🎯 (bonus: generator klubu 🏈)"
     },
     {
       "id": "typy",
