@@ -179,10 +179,10 @@ export const lesson1ErrorRiddles: ErrorRiddle[] = [
         fix: 'print("Cześć!")',
     },
     {
-        code: 'print("Poziom: " + 7)',
-        err: 'TypeError',
-        why: 'Znak + nie łączy bezpośrednio napisu (str) z liczbą całkowitą (int).',
-        fix: 'print("Poziom:", 7)',
+        code: 'print("Liczba: " 7)',
+        err: 'SyntaxError',
+        why: 'Elementy w print() oddziela się przecinkiem — bez niego Python widzi dwa sklejone elementy i zgłasza błąd składni.',
+        fix: 'print("Liczba:", 7)',
     },
     {
         code: 'print("Start)',
@@ -224,12 +224,6 @@ export const lesson1Quiz: QuizQuestion[] = [
         opts: ['Wypisze słowo Hello', 'SyntaxError — brak średnika', 'NameError — Python szuka zmiennej', 'Nic się nie wypisze'],
         ans: 2,
         exp: 'Bez cudzysłowów Python traktuje Hello jak nazwę zmiennej, która nie istnieje.',
-    },
-    {
-        q: 'Która z poniższych linii wywoła błąd typu (TypeError)?',
-        opts: ['print("Punkty:", 10)', 'print("Punkty: " + 10)', 'print("ha" * 3)', 'print(10 + 5)'],
-        ans: 1,
-        exp: 'Operator + nie łączy napisu (str) z liczbą (int) bez str(...) lub przecinka.',
     },
 ]
 
