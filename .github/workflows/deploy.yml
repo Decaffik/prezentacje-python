@@ -37,7 +37,6 @@ jobs:
             dir=$(dirname "$d")
             name=$(basename "$dir")
             npx slidev build "$d" --base "/${{ github.event.repository.name }}/$name/"
-            mkdir -p "dist/$name"
             mv "$dir/dist" "dist/$name"
           done
           cp landing/index.html dist/index.html
