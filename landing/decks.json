@@ -25,15 +25,15 @@
       "project": "Przywitanie gracza 🎯 (bonus: generator klubu 🏈)"
     },
     {
-      "id": "typy",
-      "path": "",
+      "id": "palindromy",
+      "path": "palindromy/",
       "act": "AKT III",
-      "title": "Typy danych",
-      "status": "Wkrótce",
-      "slides": 13,
-      "tags": ["int", "str", "float", "bool"],
-      "description": "Rozróżnianie typów i świadoma konwersja — po co w ogóle liczba to nie napis.",
-      "project": "Kalkulator i konwerter"
+      "title": "Palindromy — 4 podejścia do algorytmu",
+      "status": "Dostępna",
+      "slides": 11,
+      "tags": ["algorytmy", "dwa wskaźniki", "pętle", "matura"],
+      "description": "Jeden problem, cztery rozwiązania: porównanie po indeksach, odwrócona kopia, kontrprzykład i dwa wskaźniki. Wizualizacje literka po literce, kod omawiany linijka po linijce. Powtórka pętli, warunków i funkcji.",
+      "project": "Kobyła ma mały bok 🐴"
     },
     {
       "id": "warunkowe",
