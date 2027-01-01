@@ -13,8 +13,8 @@ class: slide-bg-grid flex flex-col items-center justify-center text-center
 
 <div class="mb-5 p-3.5 rounded-2xl ide-card mx-auto w-fit shadow-[0_0_30px_rgba(167,139,250,0.2)]">
   <svg class="w-14 h-14" viewBox="0 0 110 110" fill="none">
-<path d="M20 55C20 30 35 20 55 20C75 20 90 30 90 55C90 80 75 90 55 90C35 90 20 80 20 55Z" stroke="#a78bfa" stroke-width="5" stroke-dasharray="14 8" />
-<path d="M40 70V40M40 40h12a8 8 0 010 16H40m0 0h14a8 8 0 010 16H40" stroke="#4ade80" stroke-width="4" stroke-linecap="round" />
+    <path d="M20 55C20 30 35 20 55 20C75 20 90 30 90 55C90 80 75 90 55 90C35 90 20 80 20 55Z" stroke="#a78bfa" stroke-width="5" stroke-dasharray="14 8" />
+    <path d="M48 70V40M48 40h12a8 8 0 010 16H48m0 0h14a8 8 0 010 16H48" stroke="#4ade80" stroke-width="4" stroke-linecap="round" />
   </svg>
 </div>
 
@@ -32,7 +32,7 @@ class: slide-bg-grid flex flex-col items-center justify-center text-center
 </p>
 
 <div class="inline-flex items-center gap-2 px-3 py-1.5 rounded-xl text-xs font-mono border mb-5"
- style="border-color: var(--border-subtle, rgba(255,255,255,0.14)); background-color: rgba(0,0,0,0.25); color: var(--text-muted);">
+     style="border-color: rgba(255,255,255,0.14); background-color: rgba(0,0,0,0.25); color: var(--text-muted);">
   Wymaga: print · zmienne · typy · warunki · listy · pętle · funkcje
 </div>
 
@@ -57,16 +57,16 @@ import LetterRow from './components/LetterRow.vue'
 
 <div class="grid grid-cols-12 gap-4 my-4">
   <div class="col-span-7 ide-card p-4 text-sm leading-relaxed">
-Palindrom czyta się <strong class="text-[#a78bfa]">tak samo od przodu i od tyłu</strong>:
-<code class="font-mono text-[#4ade80]">KAJAK</code>, <code class="font-mono text-[#4ade80]">ANNA</code>,
-<code class="font-mono text-[#4ade80]">OKO</code>.
-Ale <code class="font-mono text-[#fb7185]">KONIEC</code> od tyłu to
-<code class="font-mono text-[#fb7185]">CENIOK</code> — więc nie.
+    Palindrom czyta się <strong class="text-[#a78bfa]">tak samo od przodu i od tyłu</strong>:
+    <code class="font-mono text-[#4ade80]">KAJAK</code>, <code class="font-mono text-[#4ade80]">ANNA</code>,
+    <code class="font-mono text-[#4ade80]">OKO</code>.
+    Ale <code class="font-mono text-[#fb7185]">KONIEC</code> od tyłu to
+    <code class="font-mono text-[#fb7185]">CENIOK</code> — więc nie.
   </div>
   <div class="col-span-5 rounded-xl p-4 bg-[#facc15]/10 border border-[#facc15]/30 text-sm">
-<div class="text-[11px] font-mono uppercase text-[#facc15] mb-1">Twoje zadanie dziś</div>
-Napisać funkcję <code class="font-mono">czy_palindrom(slowo)</code>,
-która zwróci True albo False dla dowolnego słowa.
+    <div class="text-[11px] font-mono uppercase text-[#facc15] mb-1">Twoje zadanie dziś</div>
+    Napisać funkcję <code class="font-mono">czy_palindrom(slowo)</code>,
+    która zwróci True albo False dla dowolnego słowa.
   </div>
 </div>
 
@@ -80,131 +80,124 @@ która zwróci True albo False dla dowolnego słowa.
 
 ---
 
-<span class="eyebrow text-[#38bdf8]">PODEJŚCIE 1</span>
-
-# Porównujemy litery po indeksach
-
-<div class="grid grid-cols-12 gap-4 mt-3">
-  <div class="col-span-5 space-y-3">
-<div class="ide-card p-3.5 text-sm">
-  <div class="font-bold text-[#e6edf3] mb-1">Pomysł</div>
-  Palindrom czyta się tak samo z obu stron. Idziemy po indeksach <code class="font-mono">i</code>
-  i porównujemy <code class="font-mono">slowo[i]</code> z lustrem:
-  <code class="font-mono text-[#38bdf8]">slowo[len(slowo) - i - 1]</code>.
-  Jeśli wszystkie pary się zgadzają — palindrom.
-</div>
-<div class="ide-card p-3.5 text-sm">
-  <div class="font-bold text-[#e6edf3] mb-1">Haczyk</div>
-  Przechodzimy po całym słowie, nawet gdy odpowiedź znamy po pierwszej parze.
-</div>
-  </div>
-
-  <div class="col-span-7">
-<div class="ide-card p-4 text-sm text-[#e6edf3]">
-
-```python {1|2|3|4|5}
-def czy_palindrom(slowo: str) -> bool:
-    for i in range(len(slowo)):
-        if slowo[i] != slowo[len(slowo) - 1 - i]:
-            return False
-    return True
-```
-
-</div>
-  </div>
-</div>
-
-<div class="mt-3 rounded-xl p-3.5 border border-[#4ade80]/30 bg-[#4ade80]/10 text-sm">
-  <strong class="text-[#4ade80]">Zaleta:</strong> nie kopiujemy słowa, więc nie potrzebujemy dodatkowej pamięci.
-</div>
-
-<!-- Notatka: Kod podświetla linie klikanie po klikaniu - omów każdą. Formula lustra: len(slowo) - i - 1 - wartości wypisać na tablicy dla i=0,1,2. -->
-
----
-
 <script setup lang="ts">
 import LetterRow from './components/LetterRow.vue'
 </script>
 
-<span class="eyebrow text-[#38bdf8]">PODEJŚCIE 1 · KROK PO KROKU</span>
-
-# Słowo KAJAK pod mikroskopem
-
-<div class="space-y-4 mt-2">
-
-<div v-click>
-  <LetterRow word="KAJAK" :highlight="[0, 4]" mark="ok" />
-  <p class="text-center text-xs mt-1 font-mono text-[#8b949e]">i = 0: slowo[0] = K, lustro = slowo[4] = K → zgadza się ✓</p>
-</div>
-
-<div v-click>
-  <LetterRow word="KAJAK" :highlight="[1, 3]" mark="ok" />
-  <p class="text-center text-xs mt-1 font-mono text-[#8b949e]">i = 1: A == A ✓</p>
-</div>
-
-<div v-click>
-  <LetterRow word="KAJAK" :highlight="[2]" />
-  <p class="text-center text-xs mt-1 font-mono text-[#8b949e]">i = 2: środkowa litera J — lustro to ona sama. Koniec słowa → <span class="text-[#4ade80] font-bold">palindrom!</span></p>
-</div>
-
-</div>
-
-<!-- Notatka: Klikaj i śledź pary. Środkowa litera słowa o nieparzystej długości jest porównywana sama ze sobą - zapamiętaj, wróci przy optymalizacji. -->
-
----
-
-<script setup lang="ts">
-import LetterRow from './components/LetterRow.vue'
-</script>
-
-<span class="eyebrow text-[#facc15]">PODEJŚCIE 2</span>
+<span class="eyebrow text-[#facc15]">PODEJŚCIE 1</span>
 
 # Odwrócona kopia słowa
 
 <div class="grid grid-cols-12 gap-4 mt-3">
-  <div class="col-span-5 space-y-3">
-<div class="ide-card p-3.5 text-sm">
-  <div class="font-bold text-[#e6edf3] mb-1">Pomysł</div>
-  Robimy kopię słowa, odwracamy ją i porównujemy z oryginałem.
-</div>
-<div class="ide-card p-3.5 text-sm">
-  <div class="font-bold text-[#e6edf3] mb-1">Koszt</div>
-  Tworzymy drugi napis — dwa razy tyle pamięci, i zawsze przeglądamy całe słowo.
-</div>
-  </div>
+  <div class="col-span-6 space-y-2">
+<div class="ide-card p-3 text-sm text-[#e6edf3]">
 
-  <div class="col-span-7">
-<div class="ide-card p-4 text-sm text-[#e6edf3]">
-
-```python {1|2|3}
+```python
 def czy_palindrom(slowo: str) -> bool:
+```
+
+</div>
+<div v-click class="ide-card p-3 text-sm text-[#e6edf3]">
+
+```python
     odwrocone = "".join(reversed(slowo))
+```
+
+</div>
+<div v-click class="ide-card p-3 text-sm text-[#e6edf3]">
+
+```python
     return odwrocone == slowo
 ```
 
 </div>
-<div v-click class="mt-2 p-2.5 rounded-xl border border-[#38bdf8]/30 bg-[#38bdf8]/10 text-xs font-mono text-[#38bdf8]">
+<div v-click class="p-2.5 rounded-xl border border-[#38bdf8]/30 bg-[#38bdf8]/10 text-xs font-mono text-[#38bdf8]">
   # skrót na przyszłość: return slowo == slowo[::-1]
 </div>
   </div>
+
+  <div class="col-span-6 space-y-3">
+    <LetterRow word="KONIEC" />
+    <div v-after>
+      <LetterRow word="CENIOK" flip />
+      <p class="text-center text-xs mt-1 font-mono text-[#facc15]">↺ powstaje odwrocona kopia słowa…</p>
+    </div>
+    <div v-after>
+      <div class="space-y-1">
+        <LetterRow word="KONIEC" :highlight="[0]" mark="bad" />
+        <LetterRow word="CENIOK" :highlight="[0]" mark="bad" />
+      </div>
+      <p class="text-center text-xs mt-1 font-mono text-[#8b949e]">porównanie: K ≠ C już na pierwszym indeksie</p>
+      <div class="mt-2 p-3 rounded-xl border-2 border-[#fb7185] bg-[#fb7185]/15 text-center font-mono font-bold text-[#fb7185]">
+        False
+      </div>
+    </div>
+  </div>
 </div>
 
-<div class="mt-4">
-  <LetterRow word="KONIEC" />
+<div class="mt-3 rounded-xl p-3.5 border border-[#fb7185]/40 bg-[#fb7185]/10 text-sm">
+  <strong class="text-[#fb7185]">Koszt:</strong> tworzymy drugi napis — dwa razy tyle pamięci,
+  i zawsze przeglądamy całe słowo.
 </div>
 
-<div v-click class="mt-3 text-center text-sm text-[#facc15]">↺ a teraz odwracamy…</div>
+<!-- Notatka: Kod składa się klik po kliku. KLUCZ: w kliknięciu nr 2 (odwrocone=...) pojawia się odwrócona kopia na ekranie (flip), w kliknięciu nr 3 (return ==...) porównanie indeksów i czerwone False. Skrót [::-1] warto zapisać na przyszłość. -->
 
-<div v-click class="mt-3">
-  <LetterRow word="CENIOK" flip />
-  <p class="text-center text-xs mt-1 font-mono text-[#8b949e]">odwrocone = "CENIOK"</p>
+---
+
+<script setup lang="ts">
+import LetterRow from './components/LetterRow.vue'
+</script>
+
+<span class="eyebrow text-[#38bdf8]">PODEJŚCIE 2</span>
+
+# Sprawdzamy wszystkie litery po kolei
+
+<div class="grid grid-cols-12 gap-4 mt-3">
+  <div class="col-span-6">
+<div class="ide-card p-4 text-sm text-[#e6edf3]">
+
+```python
+def czy_palindrom(slowo):
+    ile_liter_dobrze = 0
+    for i in range(len(slowo)):
+        if slowo[i] == slowo[len(slowo) - 1 - i]:
+            ile_liter_dobrze += 1
+    return ile_liter_dobrze == len(slowo)
+```
+
+</div>
+<div class="mt-3 p-3 rounded-xl ide-card text-xs text-[#8b949e] leading-relaxed">
+  Zamiast przerywać przy pierwszej różnicy — <strong class="text-[#e6edf3]">liczymy dobre litery</strong>.
+  Jeśli dobrzych jest tyle, co wszystkich znaków słowa, to palindrom.
+</div>
+  </div>
+
+  <div class="col-span-6 space-y-2">
+    <div v-click>
+      <LetterRow word="KONIEC" :highlight="[0, 5]" mark="bad" />
+      <p class="text-center text-xs mt-1 font-mono text-[#8b949e]">i = 0: K vs C ✗ &nbsp;·&nbsp; ile_liter_dobrze = <span class="text-[#fb7185] font-bold">0</span></p>
+    </div>
+    <div v-click>
+      <LetterRow word="KONIEC" :highlight="[1, 4]" mark="bad" />
+      <p class="text-center text-xs mt-1 font-mono text-[#8b949e]">i = 1: O vs E ✗ &nbsp;·&nbsp; ile_liter_dobrze = <span class="text-[#fb7185] font-bold">0</span></p>
+    </div>
+    <div v-click>
+      <LetterRow word="KONIEC" :highlight="[2, 3]" mark="ok" />
+      <p class="text-center text-xs mt-1 font-mono text-[#8b949e]">i = 2: N vs N ✓ &nbsp;·&nbsp; ile_liter_dobrze = <span class="text-[#4ade80] font-bold">1</span></p>
+    </div>
+    <div v-click>
+      <LetterRow word="KONIEC" :highlight="[3, 2]" mark="ok" />
+      <p class="text-center text-xs mt-1 font-mono text-[#8b949e]">i = 3: I vs I ✓ &nbsp;·&nbsp; ile_liter_dobrze = <span class="text-[#4ade80] font-bold">2</span></p>
+    </div>
+    <div v-click>
+      <div class="p-3 rounded-xl border-2 border-[#fb7185] bg-[#fb7185]/15 text-center font-mono font-bold text-[#fb7185]">
+        2 ≠ 6 → False
+      </div>
+    </div>
+  </div>
 </div>
 
-<div v-click class="mt-3 rounded-xl p-3.5 border border-[#fb7185]/40 bg-[#fb7185]/10 text-sm text-center">
-  <code class="font-mono">"CENIOK" == "KONIEC"</code> → <strong class="text-[#fb7185]">NIE</strong> → KONIEC nie jest palindromem
-</div>
-
-<!-- Notatka: Flip na słowie CENIOK to moment "wow" - daj mu chwilę. Skrót [::-1] warto zapisać na przyszłość. Zaleta podejścia: krótkie i czytelne, używa join() z lekcji o napisach. -->
+<!-- Notatka: Licznik rośnie tylko przy dobrej parze - zwróć uwagę, że podejście ZAWSZE przechodzi całe słowo, nawet gdy pierwsza para jest zła. To będzie kontrast z podejściem 3. KONIEC: dobre tylko środkowe pary N-N i I-I. -->
 
 ---
 
@@ -234,7 +227,7 @@ def czy_palindrom(slowo: str) -> bool:
   </div>
 </div>
 
-<!-- Notatka: Oddech po dwóch podejściach. Ważny message kulturowy: najpierw działa, potem szybkie. Kto słyszał o asymptotycznej złożoności? O(n) vs O(n) - szczegóły na studiach. -->
+<!-- Notatka: Oddech między podejściami. Ważny message kulturowy: najpierw działa, potem szybkie. Kto słyszał o złożoności O(n)? Szczegóły na studiach. -->
 
 ---
 
@@ -281,7 +274,7 @@ return True            # żadnej pary nie znaleziono
   </div>
 </div>
 
-<!-- Notatka: Ta sama pętla co w podejściu 1, ale inna interpretacja i wczesne wyjście. "Szukanie kontrprzykładu" to uniwersalna technika myślenia - przyda się na maturze i w życiu. -->
+<!-- Notatka: Ta sama pętla co w podejściu 2, ale inna interpretacja i wczesne wyjście. "Szukanie kontrprzykładu" to uniwersalna technika myślenia - przyda się na maturze i w życiu. Kontrast z licznikiem: licznik przeszedł całe słowo, tu wychodzimy po 1 parze. -->
 
 ---
 
@@ -293,7 +286,7 @@ return True            # żadnej pary nie znaleziono
   <div class="col-span-6">
 <div class="ide-card p-4 text-sm text-[#e6edf3]">
 
-```python {1|2}
+```python
 # po całej długości
 for i in range(len(slowo)):
     ...
@@ -368,7 +361,7 @@ import LetterRow from './components/LetterRow.vue'
   <div class="col-span-7">
 <div class="ide-card p-4 text-sm text-[#e6edf3]">
 
-```python {1|2|3|4|5|6|7}
+```python
 def czy_palindrom(slowo: str) -> bool:
     lewy, prawy = 0, len(slowo) - 1
     while lewy < prawy:
@@ -385,14 +378,14 @@ def czy_palindrom(slowo: str) -> bool:
 <div class="rounded-xl p-3.5 border border-[#4ade80]/30 bg-[#4ade80]/10 text-sm h-full">
   <div class="font-bold text-[#4ade80] mb-1">Czym to jest?</div>
   <p class="leading-relaxed text-[#e6edf3]">
-    Podejście 1 + wczesne wyjście + tylko pół słowa — wszystko w jednym,
+    Wczesne wyjście + tylko pół słowa — wszystko w jednym,
     bez żadnej dodatkowej pamięci. Ta technika wróci przy wielu innych zadaniach!
   </p>
 </div>
   </div>
 </div>
 
-<!-- Notatka: Finał lekcji. Wskaźniki L i P zbliżają się co klikanie. Zwróć uwagę na warunek while lewy < prawy (nie <=) - dla środkowej litery wystarczy. Dwa wskaźniki toTechnika kluczowa na przyszłość (np. scalanie list). -->
+<!-- Notatka: Finał lekcji. Wskaźniki L i P zbliżają się co klikanie. Zwróć uwagę na warunek while lewy < prawy (nie <=) - dla środkowej litery wystarczy. Dwa wskaźniki to technika kluczowa na przyszłość (np. scalanie list). -->
 
 ---
 
@@ -403,21 +396,21 @@ def czy_palindrom(slowo: str) -> bool:
 <div class="grid grid-cols-4 gap-3 mt-4 text-sm">
 
 <div class="ide-card p-4">
-  <div class="font-mono text-[11px] text-[#38bdf8] mb-1">PODEJŚCIE 1</div>
-  <div class="font-serif text-xl font-semibold mb-2">Indeksy</div>
-  <p class="text-xs text-[#8b949e] leading-relaxed">Pamięć: O(1)<br />Porównań: zawsze n<br />Czytelne, ale nie wychodzi wcześniej</p>
+  <div class="font-mono text-[11px] text-[#facc15] mb-1">PODEJŚCIE 1</div>
+  <div class="font-serif text-xl font-semibold mb-2">Odwrócona kopia</div>
+  <p class="text-xs text-[#8b949e] leading-relaxed">Pamięć: O(n) — drugi napis<br />Operacji: zawsze n<br />Najkrótszy kod</p>
 </div>
 
 <div class="ide-card p-4">
-  <div class="font-mono text-[11px] text-[#facc15] mb-1">PODEJŚCIE 2</div>
-  <div class="font-serif text-xl font-semibold mb-2">Odwrócona kopia</div>
-  <p class="text-xs text-[#8b949e] leading-relaxed">Pamięć: O(n)<br />Operacji: zawsze n<br />Najkrótszy kod</p>
+  <div class="font-mono text-[11px] text-[#38bdf8] mb-1">PODEJŚCIE 2</div>
+  <div class="font-serif text-xl font-semibold mb-2">Licznik dobrych</div>
+  <p class="text-xs text-[#8b949e] leading-relaxed">Pamięć: O(1)<br />Porównań: zawsze n<br />Zero wcześniejszego wyjścia</p>
 </div>
 
 <div class="ide-card p-4">
   <div class="font-mono text-[11px] text-[#fb7185] mb-1">PODEJŚCIE 3</div>
-  <div class="font-serif text-xl font-semibold mb-2">Kontrprzykład + pół</div>
-  <p class="text-xs text-[#8b949e] leading-relaxed">Pamięć: O(1)<br />Porównań: ≤ n/2<br />Myślenie o pesymistycznym przypadku</p>
+  <div class="font-serif text-xl font-semibold mb-2">Kontrprzykład</div>
+  <p class="text-xs text-[#8b949e] leading-relaxed">Pamięć: O(1)<br />Porównań: ≤ n<br />Wychodzi przy pierwszej różnicy</p>
 </div>
 
 <div class="rounded-xl p-4 border-2 border-[#4ade80]/50 bg-[#4ade80]/10">
@@ -433,7 +426,7 @@ def czy_palindrom(slowo: str) -> bool:
   albo gdy liczy się pamięć — i wtedy wybieramy świadomie.
 </div>
 
-<!-- Notatka: Tabela mentalna do matury: najpierw czytelność, potem optymalizacja. Dwa wskaźniki = technika na kolejne lata (merge sort, sumy par, usunięcie duplikatów). -->
+<!-- Notatka: Tabela mentalna do matury: najpierw czytelność, potem optymalizacja. Ciekawostka: licznik (P2) to najwolniejsze wyjście - zawsze całe słowo. Dwa wskaźniki = technika kluczowa na przyszłość (merge sort, sumy par, usunięcie duplikatów). -->
 
 ---
 
@@ -462,8 +455,7 @@ i <strong>spacje</strong> — wtedy zdanie dostanie zasłużone <code class="fon
 </div>
 
 <div v-click class="mt-3 text-center text-xs text-[#8b949e]">
-  A dla ambitnych: czy <code class="font-mono">"Zażyłe mam stały zażółć kielich mojej玛 małżonki"</code> przejdzie Twój test? 😉
+  A dla ambitnych: sprawdź, czy <code class="font-mono">"Ikar łapał raki"</code> przejdzie Twój test. 😉
 </div>
 
-<!-- Notatka: Zadanie domowe. Rozwiązanie: slowo = slowo.lower().replace(" ", "") przed petlą. Dla ambitnych: pełne zdanie palindromowe (ignorując znaki diakrytyczne i przecinki). -->
-
+<!-- Notatka: Zadanie domowe. Rozwiązanie: slowo = slowo.lower().replace(" ", "") przed petlą. Dla ambitnych: "Ikar łapał raki" - palindrom po zignorowaniu spacji i wielkości liter. -->

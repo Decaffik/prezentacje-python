@@ -30,7 +30,7 @@
       "act": "AKT III",
       "title": "Palindromy — 4 podejścia do algorytmu",
       "status": "Dostępna",
-      "slides": 11,
+      "slides": 10,
       "tags": ["algorytmy", "dwa wskaźniki", "pętle", "matura"],
       "description": "Jeden problem, cztery rozwiązania: porównanie po indeksach, odwrócona kopia, kontrprzykład i dwa wskaźniki. Wizualizacje literka po literce, kod omawiany linijka po linijce. Powtórka pętli, warunków i funkcji.",
       "project": "Kobyła ma mały bok 🐴"
